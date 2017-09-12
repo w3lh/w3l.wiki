@@ -1,6 +1,6 @@
 Latest version:
-  - http://www99.zippyshare.com/v/5eR9IcOc/file.html **1.5.1.0**
-  - http://www99.zippyshare.com/v/G7jpBlF7/file.html **1.5.1.0 SRP3**
+  - http://www77.zippyshare.com/v/Sfh3tqjh/file.html **1.5.1.1**
+  - http://www77.zippyshare.com/v/qQDZZC1N/file.html **1.5.1.1 SRP3**
 
 Old Versions:
   - http://www109.zippyshare.com/v/lPDGMtyj/file.html **1.5.0.1**
