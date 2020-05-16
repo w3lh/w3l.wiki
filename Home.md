@@ -1,11 +1,11 @@
 Latest version:
-  - http://www77.zippyshare.com/v/Sfh3tqjh/file.html **1.5.1.1**
-  - http://www77.zippyshare.com/v/qQDZZC1N/file.html **1.5.1.1 SRP3**
+  - https://www7.zippyshare.com/v/VWiyebFw/file.html **1.5.1.1**
+  - https://www7.zippyshare.com/v/ooie4jYl/file.html **1.5.1.1 SRP3**
 
 Old Versions:
-  - http://www109.zippyshare.com/v/lPDGMtyj/file.html **1.5.0.1**
-  - http://www109.zippyshare.com/v/P2H8EQxX/file.html **1.5.0.1 SRP3**
+  - https://www7.zippyshare.com/v/Jzd7eTE3/file.html **1.5.0.1**
+  - https://www7.zippyshare.com/v/E8cnBGYH/file.html **1.5.0.1 SRP3**
 
 Debug versions:
-  - http://www8.zippyshare.com/v/ESg5IyaM/file.html **1.5.0.1 Debug**
-  - http://www8.zippyshare.com/v/CdDx4yYR/file.html **1.4.0.1 Debug**
+  - https://www7.zippyshare.com/v/RVe6VEK9/file.html **1.5.0.1 Debug**
+  - https://www7.zippyshare.com/v/2qjTNTKu/file.html **1.4.0.1 Debug**
